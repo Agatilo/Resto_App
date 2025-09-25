@@ -1,0 +1,160 @@
+@font-face {
+  font-weight: 400;
+  font-family: inter;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+  font-weight: 700;
+  font-family: inter-bold;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+  font-weight: 300;
+  font-family: inter-light;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+  font-weight: 400;
+  font-family: inter-italic;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-Italic-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+  font-weight: 700;
+  font-family: inter-italic-bold;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-Italic-VariableFont_opsz\,wght.ttf);
+}
+@font-face {
+  font-weight: 300;
+  font-family: inter-italic-light;
+  src: url(/0511ef0c-29f/fonts/Inter/Inter-Italic-VariableFont_opsz\,wght.ttf);
+}
+
+
+body {
+  font-family: inter-bold, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-width: 1440px;
+  /* overflow-x: hidden; */
+}
+ 
+
+.nav-menu {
+  display: flex;
+  gap: 1em;
+  /* white-space: nowrap; */
+}
+
+nav {
+  background: linear-gradient(90deg, #fedd2c 0%, #f9c201);
+  padding: 1.2em 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #555555;
+}
+
+.nav a:active {
+  color: red;
+}
+
+.nav a:hover {
+  color: rgb(240, 3, 3);
+}
+
+.div-nav-container,
+.menu-block div {  
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* box-sizing: border-box; */
+  /* width: 100%; */
+}
+
+
+.contacts {
+  font-family: inter, sans-serif;
+  text-align: right;
+}
+
+main h1 {
+  color: #1c1c1c;
+  font-weight: 700;
+}
+
+.card-text {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  color: #FFFFFF;
+  text-align: left;
+  font-size: 16px;
+}
+
+.card1 {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(/0511ef0c-29f/images/Image\ -\ 01.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 1em;
+  width: 18em;
+  overflow: hidden;
+}
+.card2 {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(/0511ef0c-29f/images/Image\ -\ 02.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 1em;
+  width: 18em;
+  overflow: hidden;
+}
+
+.card3 {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(/0511ef0c-29f/images/Image\ -\ 03.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 1em;
+  width: 18em;
+  overflow: hidden;
+}
+
+.card4 {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(/0511ef0c-29f/images/Image\ -\ 04.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 1em;
+  width: 18em;
+  overflow: hidden;
+}
