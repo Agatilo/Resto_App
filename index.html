@@ -4,16 +4,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resto App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="./style.css" />
+  <title>Resto App</title>
 </head>
 
 <body>
-  
+  <header>
     <nav class="nav">
       <div class="div-nav-container">
         <div class="logo">
-          <a href="#"><img src="/0511ef0c-29f/logo/Logo.svg" alt="" /></a>
+          <a href="#"><img src="./logo/Logo.svg" alt="" /></a>
         </div>
         <div class="nav-menu">
           <a href="#">Меню</a>
@@ -23,37 +28,27 @@
           <a href="#">Зоны доставки</a>
         </div>
         <div class="contacts">
-          <a href="#">+0 (123) 456 78-90</a><br>
-          <a href="#">Прием заказов с 10:00 до 22:40</a>
+          <a class="number" href="#">+0 (123) 456 78-90</a>
+          <p class="orders">Прием заказов с 10:00 до 22:40</p>
         </div>
       </div>
     </nav>
-  
+  </header>
+
   <main class="main-container">
     <div class="menu-block">
       <div class="h1">
         <h1>Меню</h1>
-
       </div>
-      
-      <div class="card-block">
-        <article class="card1">
-          <span class="card-text">Пицца</span>
-        </article>
-        <article class="card2">
-          <span class="card-text">Супы</span>
-        </article>
-        <article class="card3">
-          <span class="card-text">Горячие блюда</span>
-        </article>
-        <article class="card4">
-          <span class="card-text">Салаты</span>
-        </article>
-      </div>
+      <section class="card-block">
+          <div class="card-text"><a class="card card1" href="#">Пицца</a></div>
+          <div class="card-text"><a class="card card2" href="#">Супы</a></div> 
+          <div class="card-text"><a class="card card3" href="#">Горячие блюда</a></div>  
+          <div class="card-text"><a class="card card4" href="#">Салаты</a></div>    
+      </section>
     </div>
   </main>
-  <footer></footer>
-
+  
 </body>
 
 </html>
