@@ -7,6 +7,13 @@ body {
   min-width: 1440px;
 }
 
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
 .nav-menu {
   display: flex;
   gap: 24px;
@@ -18,7 +25,45 @@ header {
   width: 100%;
 }
 
-nav, main {
+.head-message {
+  background: #1c1c1c;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.head-message a {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 0;
+
+  text-shadow: 
+  -1px -1px 0 #000000, 
+  1px -1px 0 #000000, 
+  -1px 1px 0 #000000,
+  1px 1px 0 #000000;
+}
+
+.icon-btn {
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-left: 12px;
+
+  background: 
+    url(./images/icons/Union.svg) no-repeat center / 8px,
+    url(./images/icons/Vector.svg) no-repeat center / 24px;
+}
+
+nav,
+main {
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 64px;
@@ -26,9 +71,13 @@ nav, main {
 }
 
 main {
- background: #FFFFFF;
- padding: 0 64px;
- width: 100%;
+  background: #ffffff;
+  padding: 0 64px;
+  width: 100%;
+}
+
+.main-menu {
+  margin: 0 0 32px 0;
 }
 
 .nav-menu a {
@@ -55,15 +104,15 @@ section a {
 .menu-block .h1,
 .card-block {
   max-width: 1440px;
-  margin: 0 auto;
+  /* margin: 0 auto; */
   padding: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-sizing: border-box;
+  /* box-sizing: border-box; */
 }
 
-.contacts  {
+.contacts {
   text-align: right;
 }
 
@@ -85,17 +134,23 @@ section a {
   font-size: 12px;
 }
 
+.profile-icons {
+  display: flex;
+  gap: 16px;
+  margin-left: -100px;
+}
+
 main h1 {
   color: #1c1c1c;
   font-weight: 600;
-  font-size: 48px;
+  font-size: 40px;
   margin: 32px 0;
 }
 
 .card-block {
-display: grid;
-grid-template-columns: repeat(4, 304px);
-justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(4, 304px);
+  justify-content: space-between;
 }
 
 .card {
@@ -103,7 +158,7 @@ justify-content: space-between;
   aspect-ratio: 1 / 1;
   background-size: cover;
   background-position: center;
-  border-radius: 1em;
+  border-radius: 0.6em;
 }
 
 .card1 {
@@ -137,4 +192,95 @@ justify-content: space-between;
       rgba(0, 0, 0, 0)
     ),
     url(./images/Image\ -\ 04.jpg);
+}
+
+.new-card > li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 462px;
+  /* box-sizing: border-box; */
+}
+
+.new-card a {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 8px;
+  gap: 8px;
+}
+
+.new-card h3 {
+  font-family: inter, sans-serif;
+  color: #1c1c1c;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: normal;
+  margin: 0 0 10px 0;
+}
+
+.new-card p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  color: #727272;
+  font-family: inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  padding: 0px;
+  margin: 0px;
+}
+
+.submit {
+  background: #f4f4f4;
+  color: #1c1c1c;
+  font-family: inter, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: normal;
+
+  width: 304px;
+  height: 56px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.new-menu {
+  margin: 0 0 32px 0;
+}
+
+.new-card1 {
+  background-image: url(./images/new/Image\ -\ 1.jpg);
+}
+.new-card2 {
+  background-image: url(./images/new/Image\ -\ 2.jpg);
+}
+.new-card3 {
+  background-image: url(./images/new/Image\ -\ 3.jpg);
+}
+.new-card4 {
+  background-image: url(./images/new/Image\ -\ 4.jpg);
+}
+
+.popular-menu {
+  margin: 0 0 32px 0;
+}
+.popular-card1 {
+  background-image: url(./images/popular/Image\ -\ 5.jpg);
+}
+.popular-card2 {
+  background-image: url(./images/popular/Image\ -\ 6.jpg);
+}
+.popular-card3 {
+  background-image: url(./images/popular/Image\ -\ 02.png);
+}
+.popular-card4 {
+  background-image: url(./images/popular/Image\ -\ 7.jpg);
 }

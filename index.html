@@ -14,41 +14,151 @@
 </head>
 
 <body>
+
+  <div class="head-message">
+    <a href="#">Бесплатная доставка от 1 000 ₽</a>
+    <button class="icon-btn"></button>
+  </div>
+
   <header>
     <nav class="nav">
-      <div class="div-nav-container">
-        <div class="logo">
-          <a href="#"><img src="./logo/Logo.svg" alt="" /></a>
-        </div>
-        <div class="nav-menu">
+
+      <ul class="div-nav-container">
+
+        <li class="logo">
+          <a href="#"><img src="./logo/Logo.svg" alt="Логотип" /></a>
+        </li>
+        <li class="nav-menu">
           <a href="#">Меню</a>
           <a href="#">Акции</a>
           <a href="#">О нас</a>
           <a href="#">События</a>
           <a href="#">Зоны доставки</a>
-        </div>
-        <div class="contacts">
+        </li>
+        <li class="contacts">
           <a class="number" href="#">+0 (123) 456 78-90</a>
           <p class="orders">Прием заказов с 10:00 до 22:40</p>
-        </div>
-      </div>
+        </li>
+        <li class="profile-icons">
+          <a class="profile" href="#"><img src="./images/icons/outline.svg" alt="Профиль"></a>
+          <a class="basket" href="#"><img src="./images/icons/basket.svg" alt="Корзина"></a>
+        </li>
+
+      </ul>
+
     </nav>
   </header>
 
   <main class="main-container">
     <div class="menu-block">
-      <div class="h1">
-        <h1>Меню</h1>
-      </div>
-      <section class="card-block">
-          <div class="card-text"><a class="card card1" href="#">Пицца</a></div>
-          <div class="card-text"><a class="card card2" href="#">Супы</a></div> 
-          <div class="card-text"><a class="card card3" href="#">Горячие блюда</a></div>  
-          <div class="card-text"><a class="card card4" href="#">Салаты</a></div>    
+
+      <section class="main-menu">
+        <div class="h1">
+          <h1>Меню</h1>
+        </div>
+        <ul class="card-block">
+          <li><a class="card card1" href="#">Пицца</a></li>
+          <li><a class="card card2" href="#">Супы</a></li>
+          <li><a class="card card3" href="#">Горячие блюда</a></li>
+          <li><a class="card card4" href="#">Салаты</a></li>
+        </ul>
       </section>
+
+      <section class="new-menu">
+        <div class="h1">
+          <h1>Новинки</h1>
+        </div>
+
+        <ul class="card-block new-card">
+          <li>
+            <a class="card new-card1" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <div>
+              <h3>Китайский яичный суп</h3>
+              <p>Традиционный китайский суп с яйцом и томатами черри</p>
+            </div>
+            <button class="submit">350 ₽</button>
+          </li>
+
+          <li>
+            <a class="card new-card2" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <div>
+              <h3>Паэлья</h3>
+              <p>Традиционное испанское блюдо — рис, колбаски чоризо, куриное бедро, кальмар, кукуруза, горошек, специи
+              </p>
+            </div>
+            <button class="submit">660 ₽</button>
+          </li>
+
+          <li>
+            <a class="card new-card3" href="#"></a>
+            <div>
+              <h3>Биф Бургеньон</h3>
+              <p>Блюдо французской кухни — тушёные кусочки говядины с картофелем и болгарским перцем</p>
+            </div>
+            <button class="submit">630 ₽</button>
+          </li>
+
+          <li>
+            <a class="card new-card4" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <div>
+              <h3>Битые огурцы</h3>
+              <p>Салат из свежих битых огурцов с уйгурским соусом, кешью и кунжутом</p>
+            </div>
+            <button class="submit">320 ₽</button>
+          </li>
+        </ul>
+      </section>
+
+      <section class="popular-menu">
+        <div class="h1">
+          <h1>Популярное</h1>
+        </div>
+
+        <ul class="card-block new-card">
+          <li>
+            <a class="card popular-card1" href="#"></a>
+            <div>
+              <h3>Пепперони</h3>
+              <p>Просто и вкусно - томатная основа маринара, колбаски пепперони и сыр моцарелла</p>
+            </div>
+            <button class="submit">660 ₽</button>
+          </li>
+
+          <li>
+            <a class="card popular-card2" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <div>
+              <h3>Груша Горгонзола</h3>
+              <p>Нежная пицца на основе сливочного соуса с сыром горгондзола, грушей, медом и кедровыми орехами</p>
+            </div>
+            <button class="submit">780 ₽</button>
+          </li>
+
+          <li>
+            <a class="card popular-card3" href="#"></a>
+            <div>
+              <h3>Фо Бо</h3>
+              <p>Вьетнамский суп с рисовой лапшой, в котором используется говядина, свежая зелень и ростки сои. Подают
+                с добавками, такими как мята, долька лайма, острый соус шрирача, азиатский уксус и лаоганма</p>
+            </div>
+            <button class="submit">490 ₽</button>
+          </li>
+
+          <li>
+            <a class="card popular-card4" href="#"><img src="./images/icons/sharp.svg" alt=""><img
+                src="./images/icons/seafood.svg" alt=""></a>
+            <div>
+              <h3>Том Ям с морепродуктами</h3>
+              <p>Традиционный тайский суп, на основе кокосового молока и сливок, с добавлением креветок, кальмаров,
+                грибов шиитаке и шампиньонов, помидоров черри и свежей зелени. Подается с паровым тайским рисом</p>
+            </div>
+            <button class="submit">590 ₽</button>
+          </li>
+        </ul>
+      </section>
+
     </div>
   </main>
-  
+
 </body>
 
 </html>
