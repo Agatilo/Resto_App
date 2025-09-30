@@ -13,7 +13,6 @@ ul {
   padding: 0;
 }
 
-
 .nav-menu {
   display: flex;
   gap: 24px;
@@ -42,11 +41,8 @@ header {
   text-decoration: none;
   padding: 12px 0;
 
-  text-shadow: 
-  -1px -1px 0 #000000, 
-  1px -1px 0 #000000, 
-  -1px 1px 0 #000000,
-  1px 1px 0 #000000;
+  text-shadow: -1px -1px 0 #000000, 1px -1px 0 #000000, -1px 1px 0 #000000,
+    1px 1px 0 #000000;
 }
 
 .icon-btn {
@@ -57,8 +53,7 @@ header {
   cursor: pointer;
   margin-left: 12px;
 
-  background: 
-    url(./images/icons/Union.svg) no-repeat center / 8px,
+  background: url(./images/icons/Union.svg) no-repeat center / 8px,
     url(./images/icons/Vector.svg) no-repeat center / 24px;
 }
 
@@ -76,7 +71,12 @@ main {
   width: 100%;
 }
 
-.main-menu {
+.main-menu,
+.new-menu,
+.popular-menu,
+.stock,
+.events,
+.location {
   margin: 0 0 32px 0;
 }
 
@@ -102,14 +102,15 @@ section a {
 
 .div-nav-container,
 .menu-block .h1,
-.card-block {
+.card-block,
+.stock-block,
+.event-block,
+.location-block {
   max-width: 1440px;
-  /* margin: 0 auto; */
   padding: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  /* box-sizing: border-box; */
 }
 
 .contacts {
@@ -119,7 +120,7 @@ section a {
 .number {
   text-decoration: none;
   color: #555555;
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
   font-weight: 600;
   font-style: normal;
   font-size: 18px;
@@ -128,7 +129,7 @@ section a {
 .orders {
   margin: 0;
   color: #555555;
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
   font-style: normal;
   font-weight: 400;
   font-size: 12px;
@@ -213,7 +214,7 @@ main h1 {
 }
 
 .new-card h3 {
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
   color: #1c1c1c;
   font-size: 18px;
   font-weight: 600;
@@ -229,7 +230,7 @@ main h1 {
   text-overflow: ellipsis;
 
   color: #727272;
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 16px;
   font-weight: 400;
   font-style: normal;
@@ -240,7 +241,7 @@ main h1 {
 .submit {
   background: #f4f4f4;
   color: #1c1c1c;
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 18px;
   font-weight: 600;
   font-style: normal;
@@ -250,10 +251,6 @@ main h1 {
   border-radius: 15px;
   border: none;
   cursor: pointer;
-}
-
-.new-menu {
-  margin: 0 0 32px 0;
 }
 
 .new-card1 {
@@ -269,9 +266,6 @@ main h1 {
   background-image: url(./images/new/Image\ -\ 4.jpg);
 }
 
-.popular-menu {
-  margin: 0 0 32px 0;
-}
 .popular-card1 {
   background-image: url(./images/popular/Image\ -\ 5.jpg);
 }
@@ -283,4 +277,168 @@ main h1 {
 }
 .popular-card4 {
   background-image: url(./images/popular/Image\ -\ 7.jpg);
+}
+
+.stock-block {
+  display: grid;
+  grid-template-columns: repeat(2, 640px);
+  justify-content: space-between;
+}
+
+.card-stock,
+.card-event,
+.card-location {
+  position: relative;
+  width: 576px;
+  height: 328px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.6em;
+}
+
+.stock-block a,
+.event-block a,
+.location-block a {
+  font-family: "Inter", sans-serif;
+  font-family: 600;
+  font-size: 32px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* justify-content: flex-end; */
+  align-items: flex-start;
+  color: #ffffff;
+  padding: 32px 32px;
+  /* gap: 40%; */
+}
+
+.card-stock :nth-child(1) {
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 8px 10px;
+  border-radius: 7px;
+  margin: 0;
+}
+
+.card-stock :nth-child(2) {
+  padding: 0;
+  margin: 0;
+}
+
+.stock1 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/stock/Image\ -\ 01.png);
+}
+.stock2 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/stock/Image\ -\ 02.png);
+}
+
+.card-event > p,
+.card-location > p {
+  padding: 0;
+  margin: 0;
+}
+
+.card-event div,
+.card-location div {
+  display: flex;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.card-event div > div,
+.card-location div > div {
+  display: flex;
+  gap: 8px;
+}
+
+.card-event div div p,
+.card-location div div p {
+  font-size: 14px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 8px 10px;
+  border-radius: 7px;
+  margin: 0;
+}
+
+.event1 div div:last-child p,
+.location1 div div:last-child p,
+.location2 div div:last-child p {
+  font-size: 14px;
+  color: rgba(28, 28, 28, 1);
+  background: rgba(254, 221, 44, 1);
+  border-radius: 7px;
+  padding: 8px 10px;
+  margin: 0;
+}
+
+.event2 div div:last-child p {
+  color: rgba(255, 255, 255, 1);
+  background: rgba(114, 114, 114, 1);
+}
+
+.card-event > div > div:last-child,
+.card-location > div > div:last-child {
+  justify-content: flex-end;
+}
+
+.event1 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/events/Image\ -\ 01.png);
+}
+
+.event2 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/events/Image\ -\ 02.png);
+}
+
+.submit-event {
+  font-family: "Inter";
+  font-style: normal;
+  font-size: 18px;
+  font-weight: 600;
+  width: 100%;
+  background: #ffffff;
+  color: #1c1c1c;
+  border: 2px solid #1c1c1c;
+  border-radius: 15px;
+  padding: 16px 24px;
+  margin-top: 32px;
+  cursor: pointer;
+}
+
+.location1 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/locations/Image\ -\ 01.png);
+}
+
+.location2 {
+  background-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0)
+    ),
+    url(./images/locations/Image\ -\ 02.png);
 }
