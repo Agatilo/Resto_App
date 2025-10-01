@@ -30,6 +30,13 @@ header {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+
+}
+
+.head-message.hidden {
+  opacity: 0;
+  max-height: 0;
+  padding: 0 20px;
 }
 
 .head-message a {
@@ -58,7 +65,8 @@ header {
 }
 
 nav,
-main {
+main,
+footer nav {
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 64px;
@@ -77,7 +85,7 @@ main {
 .stock,
 .events,
 .location {
-  margin: 0 0 32px 0;
+  margin: 0 0 64px 0;
 }
 
 .nav-menu a {
@@ -88,6 +96,10 @@ main {
 
 a:active {
   color: rgb(255, 0, 106);
+}
+
+.nav a:hover {
+  color: #1C1C1C;
 }
 
 section a {
@@ -101,11 +113,12 @@ section a {
 }
 
 .div-nav-container,
-.menu-block .h1,
+.menu-block h2,
 .card-block,
 .stock-block,
 .event-block,
-.location-block {
+.location-block,
+.footer-container {
   max-width: 1440px;
   padding: 0;
   display: flex;
@@ -141,7 +154,19 @@ section a {
   margin-left: -100px;
 }
 
-main h1 {
+.profile img {
+  transition: opacity 1s ease;
+}
+
+.profile:hover img {
+  content: url(./images/icons/hover-outline.svg);
+}
+
+.basket:hover img {
+  content: url(./images/icons/basket-hover.svg);
+}
+
+main h2 {
   color: #1c1c1c;
   font-weight: 600;
   font-size: 40px;
@@ -168,7 +193,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/Image\ -\ 01.jpg);
+    url(./images/Image1.jpg);
 }
 .card2 {
   background-image: linear-gradient(
@@ -176,7 +201,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/Image\ -\ 02.png);
+    url(./images/Image2.png);
 }
 .card3 {
   background-image: linear-gradient(
@@ -184,7 +209,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/Image\ -\ 03.jpg);
+    url(./images/Image3.jpg);
 }
 .card4 {
   background-image: linear-gradient(
@@ -192,7 +217,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/Image\ -\ 04.jpg);
+    url(./images/Image4.jpg);
 }
 
 .new-card > li {
@@ -213,16 +238,20 @@ main h1 {
   gap: 8px;
 }
 
-.new-card h3 {
+.new-card h3,
+.new-card h3 a {
   font-family: "Inter", sans-serif;
   color: #1c1c1c;
   font-size: 18px;
   font-weight: 600;
   font-style: normal;
   margin: 0 0 10px 0;
+  justify-content: flex-start;
+  padding: 0;
 }
 
-.new-card p {
+.new-card p,
+.new-card p a {
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -253,30 +282,34 @@ main h1 {
   cursor: pointer;
 }
 
+.submit:hover {
+  background: #E8E8E8;
+}
+
 .new-card1 {
-  background-image: url(./images/new/Image\ -\ 1.jpg);
+  background-image: url(./images/new/Image1.jpg);
 }
 .new-card2 {
-  background-image: url(./images/new/Image\ -\ 2.jpg);
+  background-image: url(./images/new/Image2.jpg);
 }
 .new-card3 {
-  background-image: url(./images/new/Image\ -\ 3.jpg);
+  background-image: url(./images/new/Image3.jpg);
 }
 .new-card4 {
-  background-image: url(./images/new/Image\ -\ 4.jpg);
+  background-image: url(./images/new/Image4.jpg);
 }
 
 .popular-card1 {
-  background-image: url(./images/popular/Image\ -\ 5.jpg);
+  background-image: url(./images/popular/Image5.jpg);
 }
 .popular-card2 {
-  background-image: url(./images/popular/Image\ -\ 6.jpg);
+  background-image: url(./images/popular/Image6.jpg);
 }
 .popular-card3 {
-  background-image: url(./images/popular/Image\ -\ 02.png);
+  background-image: url(./images/popular/Image2.png);
 }
 .popular-card4 {
-  background-image: url(./images/popular/Image\ -\ 7.jpg);
+  background-image: url(./images/popular/Image7.jpg);
 }
 
 .stock-block {
@@ -332,7 +365,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/stock/Image\ -\ 01.png);
+    url(./images/stock/Image1.png);
 }
 .stock2 {
   background-image: linear-gradient(
@@ -340,7 +373,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/stock/Image\ -\ 02.png);
+    url(./images/stock/Image2.png);
 }
 
 .card-event > p,
@@ -398,7 +431,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/events/Image\ -\ 01.png);
+    url(./images/events/Image1.png);
 }
 
 .event2 {
@@ -407,7 +440,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/events/Image\ -\ 02.png);
+    url(./images/events/Image2.png);
 }
 
 .submit-event {
@@ -431,7 +464,7 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/locations/Image\ -\ 01.png);
+    url(./images/locations/Image1.png);
 }
 
 .location2 {
@@ -440,5 +473,118 @@ main h1 {
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0)
     ),
-    url(./images/locations/Image\ -\ 02.png);
+    url(./images/locations/Image2.png);
+}
+
+footer {
+  background: rgba(28, 28, 28, 1);
+  padding: 1em 0;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(166, 166, 166, 1);
+  padding: 1px 0;
+}
+
+.footer-container,
+.footer-credits {
+  margin: 32px 0;
+}
+
+.footer-container:nth-child(2) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.footer-container:nth-child(2) .footer-menu {
+  justify-content: center;
+}
+
+.footer-container:nth-child(2) .footer-icon {
+  justify-content: end;
+}
+
+.footer-menu {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-menu a {
+  text-decoration: none;
+  color: rgba(166, 166, 166, 1);
+}
+
+.nav-footer > ul a {
+  color: rgba(244, 244, 244, 1);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nav-footer > ul a:hover {
+  color: #A6A6A6;
+}
+
+.nav-footer .number {
+  color: #f4f4f4;
+  font-size: 24px;
+}
+
+.nav-footer .number:hover {
+  color: #A6A6A6;
+}
+
+.nav-footer > .footer-container div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-container:last-child a:hover {
+  color: #FFFFFF;
+}
+
+.nav-footer .orders,
+.footer-credits p a {
+  color: rgba(166, 166, 166, 1);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer-credits {
+  text-align: center;
+}
+
+.footer-credits a:hover {
+  color: #FFFFFF;
+}
+
+.footer-icon {
+  display: flex;
+  gap: 8px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: #393939;
+}
+
+.appstore:hover img {
+  content: url(./images/footer/hover-app-store.svg);
+}
+ 
+.google:hover img {
+  content: url(./images/footer/hover-google.svg);
+}
+
+.telegram:hover img {
+  content: url(./images/footer/hover-telegram.png);
+}
+
+.vk:hover img {
+  content: url(./images/footer/hover-vk.png);
+}
+
+.whatsapp:hover img {
+  content: url(./images/footer/hover-whatsapp.png);
 }
