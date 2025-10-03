@@ -1,3 +1,3 @@
 # RestoApp
-name: Агат
+Aвтор проекта: Агат
 nickname: Agat

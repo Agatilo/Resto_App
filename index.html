@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="./style.css">
   <title>Resto App</title>
 </head>
@@ -16,7 +16,7 @@
 <body>
 
   <div class="head-message">
-    <a href="#">Бесплатная доставка от 1 000 ₽</a>
+    <p>Бесплатная доставка от 1 000 ₽</p>
     <button class="icon-btn"></button>
   </div>
 
@@ -24,7 +24,7 @@
     <nav class="nav">
       <ul class="div-nav-container">
         <li class="logo">
-          <a href="#"><img src="./logo/Logo.svg" alt="Логотип"></a>
+          <a href="#"><img src="./logo/logo.svg" alt="Логотип"></a>
         </li>
 
         <li class="nav-menu">
@@ -41,8 +41,16 @@
         </li>
 
         <li class="profile-icons">
-          <a class="profile" href="#"><img src="./images/icons/outline.svg" alt="Профиль"></a>
-          <a class="basket" href="#"><img src="./images/icons/basket.svg" alt="Корзина"></a>
+          <a class="profile" href="#">
+            <!-- <img src="./images/icons/outline.png" alt="Профиль"> -->
+            <img src="./images/icons/outline.svg" alt="Профиль" class="icon default">
+            <img src="./images/icons/hover-outline.svg" alt="Профиль цветной" class="icon hover">
+          </a>
+          <a class="basket" href="#">
+            <!-- <img src="./images/icons/basket.png" alt="Корзина"> -->
+            <img src="./images/icons/basket.svg" alt="Корзина" class="icon default">
+            <img src="./images/icons/hover-basket.svg" alt="Корзина цветная" class="icon hover">
+          </a>
         </li>
       </ul>
     </nav>
@@ -69,7 +77,9 @@
 
         <ul class="card-block new-card">
           <li>
-            <a class="card new-card1" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <a class="card new-card1" href="#">
+              <img src="./images/icons/vegetarian.svg" alt="Вегетарианская">
+            </a>
             <div>
               <h3><a href="#">Китайский яичный суп</a></h3>
               <p><a href="#">Традиционный китайский суп с яйцом и томатами черри</a></p>
@@ -78,7 +88,9 @@
           </li>
 
           <li>
-            <a class="card new-card2" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <a class="card new-card2" href="#">
+              <img src="./images/icons/vegetarian.svg" alt="Вегетарианская">
+            </a>
             <div>
               <h3><a href="#">Паэлья</a></h3>
               <p><a href="#">Традиционное испанское блюдо — рис, колбаски чоризо, куриное бедро, кальмар, кукуруза,
@@ -98,7 +110,7 @@
           </li>
 
           <li>
-            <a class="card new-card4" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <a class="card new-card4" href="#"><img src="./images/icons/vegetarian.svg" alt="Вегетарианская"></a>
             <div>
               <h3><a href="#">Битые огурцы</a></h3>
               <p><a href="#">Салат из свежих битых огурцов с уйгурским соусом, кешью и кунжутом</a></p>
@@ -123,7 +135,7 @@
           </li>
 
           <li>
-            <a class="card popular-card2" href="#"><img src="./images/icons/vegetarian.svg" alt=""></a>
+            <a class="card popular-card2" href="#"><img src="./images/icons/vegetarian.svg" alt="Вегетарианская"></a>
             <div>
               <h3><a href="#">Груша Горгонзола</a></h3>
               <p><a href="#">Нежная пицца на основе сливочного соуса с сыром горгондзола, грушей, медом и кедровыми
@@ -144,8 +156,10 @@
           </li>
 
           <li>
-            <a class="card popular-card4" href="#"><img src="./images/icons/sharp.svg" alt=""><img
-                src="./images/icons/seafood.svg" alt=""></a>
+            <a class="card popular-card4" href="#">
+              <img src="./images/icons/sharp.svg" alt="Острое">
+              <img src="./images/icons/seafood.svg" alt="Морепродукты">
+            </a>
             <div>
               <h3><a href="#">Том Ям с морепродуктами</a></h3>
               <p><a href="#">Традиционный тайский суп, на основе кокосового молока и сливок, с добавлением креветок,
@@ -263,15 +277,28 @@
           <p class="orders">Прием заказов с 10:00 до 22:40</p>
         </div>
         <div class="footer-icon">
-          <a class="telegram" href="#" target="_blank"><img src="./images/footer/telegram.png" alt="telegram"></a>
-          <a class="vk" href="#" target="_blank"><img src="./images/footer/vk.png" alt="vk"></a>
-          <a class="whatsapp" href="#" target="_blank"><img src="./images/footer/whatsapp .png" alt="whatsapp"></a>
+
+          <a class="telegram" href="#" target="_blank">
+            <img src="./images/footer/telegram.svg" alt="Телеграм" class="icon default">
+            <img src="./images/footer/hover-telegram.svg" alt="Телеграм" class="icon hover">
+          </a>
+
+          <a class="vk" href="#" target="_blank">
+            <img src="./images/footer/vk.svg" alt="ВК" class="icon default">
+            <img src="./images/footer/hover-vk.svg" alt="ВК" class="icon hover">
+          </a>
+
+          <a class="whatsapp" href="#" target="_blank">
+            <img src="./images/footer/whatsapp.svg" alt="Вотсап" class="icon default">
+            <img src="./images/footer/hover-whatsapp.svg" alt="Вотсап" class="icon hover">
+          </a>
+
         </div>
       </div>
 
       <ul class="footer-container">
         <li class="logo-footer">
-          <a href="#"><img src="./images/footer/Logo.svg" alt="Логотип"></a>
+          <a href="#"><img src="./images/footer/logo.svg" alt="Логотип"></a>
         </li>
         <li class="footer-menu">
           <a href="#">Меню</a>
@@ -281,15 +308,25 @@
           <a href="#">Зоны доставки</a>
         </li>
         <li class="footer-icon">
-          <a class="appstore" href="#" target="_blank"><img src="./images/footer/app-store.svg" alt="app-store"></a>
-          <a class="google" href="#" target="_blank"><img src="./images/footer/google-play.png" alt="googleplay"></a>
+
+          <a class="appstore" href="#" target="_blank">
+            <img src="./images/footer/app-store.svg" alt="ап-стор" class="icon default">
+            <img src="./images/footer/hover-app-store.svg" alt="ап-стор" class="icon hover">
+          </a>
+
+          <a class="google" href="#" target="_blank">
+            <img src="./images/footer/google-play.svg" alt="Гугл-плэй" class="icon default">
+            <img src="./images/footer/hover-google.svg" alt="Гугл-плэй" class="icon hover">
+          </a>
+
         </li>
       </ul>
 
       <div>
         <ul class="footer-container">
           <li class="footer-menu">
-            <a href="#">Copyright 2024</a>
+            <p>Copyright 2024
+            <p>
           </li>
           <li class="footer-menu">
             <a href="#">Условия оплаты, получения и возврата</a>
@@ -297,9 +334,9 @@
             <a href="#">Согласие на обработку персональных данных</a>
           </li>
           <li class="footer-icon">
-            <a class="visa" href="#"><img src="./images/footer/icons-pay-visa.png" alt="visa"></a>
-            <a class="mastercard" href="#"><img src="./images/footer/icons-pay.png" alt="mastercard"></a>
-            <a class="mir" href="#"><img src="./images/footer/icons-pay-mir.png" alt="mir"></a>
+            <p class="visa"><img src="./images/footer/visa.svg" alt="Виза"></p>
+            <p class="mastercard"><img src="./images/footer/mastercard.svg" alt="Мастеркард"></p>
+            <p class="mir"><img src="./images/footer/mir.svg" alt="Мир"></p>
           </li>
         </ul>
       </div>
@@ -311,7 +348,7 @@
     </nav>
   </footer>
 
-  <script type="module" src="script.js"></script>
+  <script src="./script.js" defer></script>
 </body>
 
 </html>
